@@ -9,6 +9,8 @@ I have not done extensive testing, I am not an experienced elisp developer, and 
 
 I've put a little bit of thought into the design though. I figured it would probably be handy to have the things I want to do with Emacs automatically saved in case I want to add them to my configuration. Elfgen has a `workshop` where your elf stores all the toys you build together. If you, as Santa, deem them worthy, you can `elfgen-gift` them to yourself - this wraps them up (changes the `elfgen/` prefix to your own (`my/` or your initials or whatever)) and sticks them in your config. At the moment it just appends them to an `.el` file but I want to have the option to generate the `--gift` function using `elfgen` itself, so that more complicated or personalized situations like literate configurations can be handled arbitrarily. I could implement that right now I guess but I just want to get this up first so I can point at a github link from my config.
 
+Everything else here is written by the bot.
+
 ## Features
 
 - **Smart command discovery**: When you type something that doesn't match any existing command, Elfgen suggests existing commands or generates custom elisp code
