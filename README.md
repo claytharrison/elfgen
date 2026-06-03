@@ -1,4 +1,4 @@
-# Elfgen - AI-Powered Command Discovery and Generation
+# Elfgen - AI-Powered Command Discovery and Generation for Emacs
 
 Elfgen (Elisp Function Generation) is a dirty hack that enhances Emacs's M-x command execution with AI-powered command discovery and code generation.
 
